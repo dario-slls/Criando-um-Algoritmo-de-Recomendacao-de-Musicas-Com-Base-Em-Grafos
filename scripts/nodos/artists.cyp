@@ -1,0 +1,10 @@
+MERGE (:Artist {id:1, name:"Tame Impala"});
+MERGE (:Artist {id:2, name:"Frank Ocean"});
+MERGE (:Artist {id:3, name:"Addison Rae"});
+MERGE (:Artist {id:4, name:"Kendrick Lamar"});
+MERGE (:Artist {id:5, name:"Doja Cat"});
+MERGE (:Artist {id:6, name:"Daniel Caesar"});
+MERGE (:Artist {id:7, name:"SZA"});
+MERGE (:Artist {id:8, name:"Childish Gambino"});
+MERGE (:Artist {id:9, name:"Adele"});
+MERGE (:Artist {id:10, name:"GIVEON"});
