@@ -28,19 +28,19 @@ O modelo inclui:
 
 ## 🔎 Screenshots:
 ![img1](screenshots/bloom-visualisation_1.png)
-***Imagem 1:** Screenshot da rede de grafos completa.*
+- ***Imagem 1:** Screenshot da rede de grafos completa.*
 
 ![img2](screenshots/bloom-visualisation_2.png)
-***Imagem 2:** Screenshot ampliada de uma das partes da rede de grafos.*
+- ***Imagem 2:** Screenshot ampliada de uma das partes da rede de grafos.*
 
 ![img3](screenshots/research_01.png)
-***Imagem 3:** Screenshot do ranking top 10 músicas mais ouvidas entre os usuários.*
+- ***Imagem 3:** Screenshot do ranking top 10 músicas mais ouvidas entre os usuários.*
 
 ![img4](screenshots/research_02.png)
-***Imagem 4:** Screenshot da contagem de músicas em comum entre os usuários.*
+- ***Imagem 4:** Screenshot da contagem de músicas em comum entre os usuários.*
 
 ![img5](screenshots/recommendation.png)
-***Imagem 5:** Screenshot do algoritmo de recomendação de músicas para os usuários.*
+- ***Imagem 5:** Screenshot do algoritmo de recomendação de músicas para os usuários.*
 
 ## 📊 Resultados:
 - Um banco de dados de um **streaming de músicas**, baseado em grafos, foi criado com sucesso.
